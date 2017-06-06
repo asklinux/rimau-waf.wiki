@@ -1,7 +1,9 @@
-********Testing Repo ********
+[rimauwafrepo]
 
-********[rimauwafrepo]********
-********name=rimauwafrepo********
-********baseurl=http://centos.tunnelbiz.com/centos********
-********enabled=1********
-********gpgcheck=1********
+name=rimauwafrepo
+
+baseurl=http://centos.tunnelbiz.com/centos
+
+enabled=1
+
+gpgcheck=0
