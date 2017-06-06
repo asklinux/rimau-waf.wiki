@@ -6,4 +6,4 @@ baseurl=http://centos.tunnelbiz.com/centos
 
 enabled=1
 
-gpgcheck=0
+gpgcheck=1
