@@ -30,7 +30,7 @@ mv source web
 
 `echo "WWW_USER2 localhost = (ALL) NOPASSWD:WWW_COMMANDS2" >> /etc/sudoers`
 
-**update selinux permission **
+**update selinux permission**
 
 semanage permissive -a httpd_t
 
