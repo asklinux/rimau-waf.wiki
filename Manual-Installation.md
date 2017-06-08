@@ -9,9 +9,11 @@ mv rimau-waf /usr/share/rimauwaf
 cd /usr/share/rimauwaf
 
 **change name source dir to web**
+
 mv source web
 
 **Run bash script to install EPEL repos **
+
 ./usr/share/rimauwaf/setup-ius.sh
 
 **Instal the dependency pakage for rimau waf**
