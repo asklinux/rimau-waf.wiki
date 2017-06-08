@@ -1,4 +1,4 @@
-** Clone the project **
+**Clone the project**
 
 git clone https://github.com/asklinux/rimau-waf.git
 
