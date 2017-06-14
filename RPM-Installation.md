@@ -1,0 +1,18 @@
+Installation using RPM Packaging for rimau-waf-1.3
+
+**Run bash script to install EPEL repos **
+
+./usr/share/rimauwaf/setup-ius.sh
+
+
+yum install php70u php70u-fpm php70u-sqlite sqlite php70u-sqlite3 httpd mod_security policycoreutils-python
+
+rpm -ivh rimau-waf-1-3.noarch.rpm
+
+systemctl start php-fmp
+systemctl start rimauwaf
+
+http://xx.xx.xx.xx:90
+
+user : admin
+password :admin
