@@ -18,7 +18,7 @@ mv source web
 
 **Instal the dependency pakage for rimau waf**
 
-`$ yum install nginx php70u php70u-fpm php70u-sqlite sqlite httpd mod_security policycoreutils-python`
+`$ yum install nginx php70u php70u-fpm php70u-sqlite sqlite php70u-sqlite3 httpd mod_security policycoreutils-python`
 
 **Change linux sudo configure **
 
