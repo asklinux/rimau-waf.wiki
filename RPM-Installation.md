@@ -6,18 +6,15 @@ wget http://centos.tunnelbiz.com/centos/download/setup-ius.sh
 
 wget http://centos.tunnelbiz.com/centos/rimau-waf-1-3.noarch.rpm
 
+wget http://centos.tunnelbiz.com/centos/download/setup-server.sh
+
 chmod +x setup-ius.sh
 
 ./setup-ius.sh
 
+chmod +x setup-server.sh
 
-yum install php70u php70u-fpm php70u-sqlite sqlite php70u-sqlite3 httpd mod_security policycoreutils-python
-
-rpm -ivh rimau-waf-1-3.noarch.rpm
-
-systemctl start php-fmp
-
-systemctl start rimauwaf
+./setup-server.sh
 
 
 http://xx.xx.xx.xx:90
