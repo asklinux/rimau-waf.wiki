@@ -6,3 +6,8 @@ Install tunnelbiz repo (test only)
 
 {{{yum install rimauwaf}}}
 
+restart server/start service
+
+http://ip:9090
+
+user/pass: admin
